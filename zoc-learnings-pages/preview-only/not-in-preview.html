@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Not in this preview | Zoc Learnings</title>
+<link rel="stylesheet" href="../css/base.css">
+</head>
+<body>
+<script src="preview.js"></script>
+<main class="pv-msg">
+<h1>This page is not in the preview</h1>
+<p>On the website, this link opens <b id="path">another page</b>.</p>
+<p><a href="../index.html">Back to the homepage</a></p>
+</main>
+<script>
+const page=new URLSearchParams(location.search).get('page');
+if(page)document.getElementById('path').textContent=page;
+</script>
+</body>
+</html>

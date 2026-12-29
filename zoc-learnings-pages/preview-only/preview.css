@@ -1,0 +1,10 @@
+.pv-head{font:600 14px/1.5 Manrope,system-ui,sans-serif;color:#030c36;background:#fff}
+.pv-note{margin:0;padding:6px 20px;background:#030c36;color:#fff;font-size:13px;text-align:center}
+.pv-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;width:min(1248px,100% - 40px);margin:0 auto;padding:12px 0}
+.pv-row img{display:block;height:40px;width:auto;margin-right:auto}
+.pv-row a{color:inherit;text-decoration:none;padding:6px 0}
+.pv-row a:hover,.pv-row a[aria-current]{color:#006aff}
+@media(max-width:700px){.pv-row{gap:2px 16px}.pv-head .pv-row a:first-child{flex:0 0 100%}}
+.pv-msg{max-width:620px;margin:0 auto;padding:72px 20px;text-align:center}
+.pv-msg h1{margin:0 0 12px;font:700 34px/1.2 Sora,Manrope,sans-serif;color:#030c36}
+.pv-msg a{color:#006aff}

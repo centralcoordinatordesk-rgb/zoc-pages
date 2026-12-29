@@ -1,0 +1,9 @@
+/* Fonts and page defaults. The live theme already loads both fonts, so this file is only needed for the preview. */
+@font-face{font-family:Sora;font-weight:100 800;font-display:swap;src:url(../fonts/sora-latin-var.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(../fonts/manrope-latin-var.woff2) format("woff2")}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#1c1c1c;font:400 16px/1.6 Manrope,system-ui,sans-serif;letter-spacing:-.1px}
+:where(h1,h2,h3,h4,h5,h6){font-family:Sora,system-ui,sans-serif;font-weight:600;letter-spacing:normal}
+:where(h1){font-weight:700}
+.zoc-snap{letter-spacing:normal}
+.zoc-sub{font-weight:500}

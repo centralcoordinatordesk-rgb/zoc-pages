@@ -1,0 +1,5 @@
+/* Two small differences on cybersecurity.html; load after category-pages.css */
+@media(max-width:1000px){
+.zp .bg{position:static;height:270px;object-position:100% 0}
+}
+.zoc-page.zoc-snap .zoc-snap__legend li:nth-child(6)::before { background: #e6ecf5; }
